@@ -202,11 +202,6 @@ footer a:hover{color:#fff;text-decoration:underline}
 .wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
 .wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
 @media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
-.cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:560px;background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.18);border-radius:4px;padding:14px 16px;display:flex;gap:14px;align-items:center;font-size:14px;line-height:1.4}
-.cookies[hidden]{display:none}
-.cookies p{margin:0;flex:1}
-.cookies button{flex:none;min-height:42px;padding:0 16px;border:0;background:var(--ink);color:#fff;font:600 15px "B",sans-serif;border-radius:3px;cursor:pointer}
-@media(max-width:700px){.cookies{left:8px;right:8px;bottom:8px;padding:8px 10px;font-size:13px;gap:10px}.cookies button{min-height:38px;padding:0 14px;font-size:14px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Broń Palna Polska","alternateName":"BPP","url":"https://bronpalnapolska.pl/","logo":"https://bronpalnapolska.pl/img/apple-touch-icon.png","email":"bronpalnapolska@gmail.com","sameAs":["https://t.me/bronpalnapolska","https://www.youtube.com/@BronPalnaPolska"]}</script>
 </head>
@@ -402,11 +397,6 @@ footer a:hover{color:#fff;text-decoration:underline}
  </div>
 </footer>
 
-<div class="cookies" id="cookies" hidden><p>Używamy tylko niezbędnych cookies. <a href="#kontakt">Polityka prywatności</a></p><button type="button" id="cookiesOk">Rozumiem</button></div>
-<script>
-try{if(!localStorage.getItem('bpp-c'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}
-document.getElementById('cookiesOk').onclick=function(){document.getElementById('cookies').hidden=true;try{localStorage.setItem('bpp-c','1')}catch(e){}};
-</script>
 <script defer>
 (function(){
  var top=document.getElementById('top'),b=document.getElementById('burger'),nav=document.getElementById('nav');
